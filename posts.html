@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Posts</title>
+    <!--Estilo personal -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- TOASTR CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+</head>
+<body>
+<header class="mt-5 mb-3">
+    <div>
+        <nav class=" d-flex flex-row">
+            <ul><a href="index.html">Home</a></ul>
+            <ul><a href="characters.html">Characters</a></ul>
+            <ul><a href="episodes.html">Episodes</a></ul>
+            <ul><a href="posts.html">My Posts</a></ul>
+            <ul><a href="table.html">GraphQL</a></ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <div class="container mt-5">
+         <form class="mb-4">
+            <!-- Titulo -->
+            <label class="form-label" for="tituloEntrada">Título de tu Post
+            </label>
+            <input id="tituloEntrada"  class="form-control mb-4" placeholder="Ingresa un título...">
+            <!-- Nombre de quien postea -->
+            <label class="form-label" for="nombreUsuario">Nombre de usuario
+            </label>
+            <input id="nombreUsuario"  class="form-control mb-4" placeholder="Ingresa tu nombre...">
+            <!-- Imagen Post -->
+            <label class="form-label" for="imagenDestacada">Sube tu imagen</label>
+            <input id="imagenDestacada" class="form-control mb-4" type="file" placeholder="Sube tu imagen">
+            <!-- Comentario -->
+            <label class="form-label" for="comentario">Contenido de la entrada</label>
+            <textarea id="comentario"  class="form-control mb-4" placeholder=""></textarea>
+            <button class="btn btn-primary" id="btnCrear">Crear Post</button>
+        </form>
+       
+        <div class="row" id="container-entradas">
+
+        </div>
+    </div>
+    
+    <!-- Modal de edición -->
+<div class="modal" tabindex="-1" id="modalEdicion">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Edit your Post</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <!-- Campo oculto para ID -->
+            <input type="hidden" id="postIdHidden">
+        <!-- Titulo -->
+            <label class="form-label" for="tituloEntradaInp">Título de tu Post
+            </label>
+            <input id="tituloEntradaInp"  class="form-control mb-4" placeholder="Ingresa un título...">
+            <!-- Nombre de quien postea -->
+            <label class="form-label" for="nombreUsuarioInp">Nombre de usuario
+            </label>
+            <input id="nombreUsuarioInp"  class="form-control mb-4" placeholder="Ingresa tu nombre...">
+            <!-- Imagen Post -->
+            <label class="form-label" for="imagenDestacadaInp">Sube tu imagen</label>
+            <input id="imagenDestacadaInp" class="form-control mb-4" type="file" placeholder="Sube tu imagen">
+            <!-- Comentario -->
+            <label class="form-label" for="comentarioInp">Contenido de la entrada</label>
+            <textarea id="comentarioInp"  class="form-control mb-4" placeholder=""></textarea>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" id="btnGuardar" data-id>Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- FIN DE MODAL -->
+</main>
+<footer class="fondo">
+    <div class="row">
+        <div class="col-md-4 mt-5 mb-3">
+            <nav>
+                <ul><a href="index.html">Home</a></ul>
+                <ul><a href="characters.html">Characters</a></ul>
+                <ul><a href="episodes.html">Episodes</a></ul>
+                <ul><a href="posts.html">My Posts</a></ul>
+                <ul><a href="table.html">GraphQL</a></ul>
+            </nav>
+        </div>
+        <div class="col-md-4 mt-5 mb-3">
+            <nav>
+                <ul><a href="https://www.adultswim.com/where-to-watch" target="_blank">Adult Swim Website</a></ul>
+                <ul><a href="instagram.com/adultswim" target="_blank">Instagram</a></ul>
+                <ul><a href="twitter.com/adultswim" target="_blank">X</a></ul>
+            </nav>
+        </div>
+        <div class="col-md-4 mt-5 mb-3">
+            <nav>
+                <ul><a href="tiktok.com/@adultswim" target="_blank">Tik Tok</a></ul>
+                <ul><a href="www.youtube.com/@adultswim">Youtube</a></ul>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+
+<!-- JQUERY-->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- TOASTR JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/jwt.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script> 
+<script src="assets/js/graph-script.js"></script> 
+<script src="assets/js/new-post.js"></script>
+</body>
+</html>

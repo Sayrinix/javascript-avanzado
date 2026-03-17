@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background: #8aeddd;
+background: linear-gradient(180deg, rgba(138, 237, 221, 1) 0%, rgba(129, 252, 230, 1) 14%, rgba(129, 241, 221, 1) 29%, rgba(130, 228, 211, 1) 41%, rgba(131, 210, 196, 1) 52%, rgba(121, 194, 186, 1) 65%, rgba(110, 177, 175, 1) 76%, rgba(71, 115, 133, 1) 100%);
+overflow-x: hidden;
+}
+
+h1, h2, h3{
+  font-family: "Bungee Shade", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
+
+h6, a{
+    font-family: "Orbitron", sans-serif !important;
+  font-optical-sizing: auto !important;
+  font-style: normal !important;
+}
+
+h4, p{
+font-family: "Noto Sans", sans-serif !important;
+  font-optical-sizing: auto !important;
+  font-style: normal !important;
+  font-weight: 300 !important;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.gif{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  filter: blur(6px); 
+  opacity: 0.6;      
+  transition: filter 300ms ease, opacity 300ms ease;
+}
+
+.gif:hover{
+  filter: blur(0);
+  opacity: 1;
+}
+
+.img-modal{
+  width: 100%;        
+  max-height: 300px;  
+  object-fit: contain;
+}
+
+ul{
+list-style-type: none;
+}
+
+ul a{
+  text-decoration: none;
+  color: black;
+}
+
+ul a:hover{
+  color: blue;
+}
+
+.fondo{
+  background-color: turquoise;
+}
+
+.cont-img{
+  width: 100%;
+  height: 300px;
+}
+
+.cont-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contenedor-ent {
+  background: #baf5f5;
+  padding: 20px;
+  border-radius: 12px; 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contenedor-ent:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
